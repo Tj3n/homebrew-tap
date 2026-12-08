@@ -1,7 +1,9 @@
 # Tj3n's Homebrew tap
 
 ```sh
-brew install --cask tj3n/tap/cattyping
+brew tap tj3n/tap
+brew trust tj3n/tap        # Homebrew asks you to trust third-party taps once
+brew install --cask cattyping
 ```
 
 | Cask | App |
