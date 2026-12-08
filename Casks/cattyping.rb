@@ -13,13 +13,16 @@ cask "cattyping" do
   end
 
   depends_on arch: :arm64
+  depends_on :macos
 
   app "CatTyping.app"
 
   # The app is not notarized; without this, Gatekeeper blocks the first launch.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/CatTyping.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/CatTyping.app"],
+        writable_paths: ["CatTyping.app"],
+        writable_base:  :appdir
   end
 
   uninstall quit: "com.tienvu.cat"
