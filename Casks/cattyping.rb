@@ -1,6 +1,6 @@
 cask "cattyping" do
-  version "1.6.0"
-  sha256 "6650d7985d17d82b32bede05a49d69c84508c81c0fc1b5c24c5f0f12aacfc097"
+  version "1.6.1"
+  sha256 "33015938bf98da32081311cf0fba8f80f19555610569a29645871b500ba1db7b"
 
   url "https://github.com/Tj3n/CatTyping/releases/download/v#{version}/CatTyping-#{version}-macos-arm64.dmg"
   name "CatTyping"
